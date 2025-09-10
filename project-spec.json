@@ -1,0 +1,38 @@
+{
+  "project": "Youth Digital Discipline Hub",
+  "goal": "Help Muslim youth break digital addiction, master self-discipline, and reclaim time for deen and personal growth.",
+  "audience": "Muslim youth ages 13-25, plus parents and schools who want to support them.",
+  "features": {
+    "phase_1": [
+      "Landing page with signup form for newsletter/community",
+      "Blog section for guides and articles (e.g., digital detox, sunnah habits)",
+      "7-day Digital Detox Challenge page with daily tasks",
+      "Link to external community (Discord/Telegram)",
+      "Responsive mobile-first design"
+    ],
+    "phase_2": [
+      "Gamified challenge system with streaks and badges",
+      "User dashboard for tracking progress",
+      "AI-powered habit reminders (e.g., 'Did you pray before scrolling?')",
+      "Halal content recommendations (apps, media, learning)"
+    ]
+  },
+  "design_style": {
+    "theme": "modern, youth-friendly, Islamic minimalism",
+    "colors": ["#16A34A", "#111827", "#FFFFFF"],
+    "fonts": "bold, clean sans-serif for headlines; readable font for body",
+    "tone": "motivational, empowering, relatable"
+  },
+  "constraints": [
+    "Halal-compliant design: no music imagery, no inappropriate visuals",
+    "Keep UI simple and mobile-friendly",
+    "Content must align with Islamic values"
+  ],
+  "stack": {
+    "frontend": "Next.js with Tailwind CSS",
+    "backend": "Node.js (optional for Phase 1, static pages possible)",
+    "database": "None for MVP; later add Firebase or Supabase for users",
+    "deployment": "Vercel"
+  },
+  "output": "Production-ready Next.js project with clean folder structure and reusable components."
+}
